@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media Converter — Grabloop</title>
+<meta name="description" content="Convert video (MP4, MOV, WEBM, MKV) and audio (MP3, WAV, AAC, M4A, OGG, FLAC) online with FFmpeg.">
+<link rel="canonical" href="https://grabloop.example/media-converter.html">
+<meta property="og:title" content="Media Converter — Grabloop">
+<meta property="og:description" content="Convert video (MP4, MOV, WEBM, MKV) and audio (MP3, WAV, AAC, M4A, OGG, FLAC) online with FFmpeg.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 64 64" role="img" aria-label="Grabloop logo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#00C2A8"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/><path d="M32 14v22m0 0l-9-9m9 9l9-9" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M18 44c3 4 8 6 14 6s11-2 14-6" stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none"/></svg></span><span>Grab<strong>loop</strong></span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn">☰</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="video-downloader.html">Video Downloader</a><a href="no-watermark.html">No Watermark</a><a href="audio-downloader.html">Audio Downloader</a><a href="video-to-mp3.html">Video to MP3</a><a href="media-converter.html" class=active>Converter</a><a href="faq.html">FAQ</a></nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Toggle light and dark mode">◐</button>
+</header>
+<main id="main">
+<section class="hero tool-hero">
+<h1>Media Converter</h1><p class="lede">Upload a video or audio file and convert it to the format you need.</p>
+<form class="convert-form" data-converter="media">
+  <label class="dropzone">
+    <input type="file" accept="video/*,audio/*,.mp4,.mov,.webm,.mkv,.avi,.mp3,.wav,.aac,.m4a,.ogg,.flac" required>
+    <span class="dz-title">Drop your file here or tap to choose</span>
+    <span class="dz-sub">Video or audio file · Max 50 MB</span>
+    <span class="dz-file" aria-live="polite"></span>
+  </label>
+  <div class="convert-row">
+    <label>Output <select name="format"><option value="mp4">MP4</option><option value="mov">MOV</option><option value="webm">WEBM</option><option value="mkv">MKV</option><option value="mp3">MP3</option><option value="wav">WAV</option><option value="aac">AAC</option><option value="m4a">M4A</option><option value="ogg">OGG</option><option value="flac">FLAC</option></select></label>
+    
+    <button type="submit" class="btn primary" disabled>Convert</button>
+  </div>
+  <progress class="progress" max="100" value="0" hidden></progress>
+  <div class="status" role="status" aria-live="polite"></div>
+</form>
+<p class="fine">Files are processed for conversion and deleted from the server right after.
+Only convert media you own or have permission to use.</p>
+</section><section class="section"><h2>Frequently asked questions</h2><details><summary>Which conversions are supported?</summary><p>Video to MP4/MOV/WEBM/MKV, video to audio, and audio between MP3, WAV, AAC, M4A, OGG and FLAC.</p></details><details><summary>What is the size limit?</summary><p>50 MB per upload in the free tier.</p></details></section>
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 64 64" role="img" aria-label="Grabloop logo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#00C2A8"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/><path d="M32 14v22m0 0l-9-9m9 9l9-9" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M18 44c3 4 8 6 14 6s11-2 14-6" stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none"/></svg></span><span>Grab<strong>loop</strong></span></a>
+    <p>Download. Convert. Done.<br>Only download media you own or have permission to use.</p></div>
+    <div><h3>Downloader</h3><a href="video-downloader.html">Video Downloader</a><a href="no-watermark.html">No Watermark</a><a href="audio-downloader.html">Audio Downloader</a></div>
+    <div><h3>Converter</h3><a href="video-to-mp3.html">Video to MP3</a><a href="media-converter.html">Media Converter</a><a href="how-it-works.html">How It Works</a></div>
+    <div><h3>Company</h3><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+  </div>
+  <p class="copy">© 2026 Grabloop · Operated by Infinite Cloud</p>
+</footer>
+<script src="assets/app.js" defer></script>
+</body></html>

@@ -1,0 +1,1 @@
+{"description":"Grabloop — All-in-One Downloader & Media Converter. Download. Convert. Done.","engines":{"node":">=18"},"name":"grabloop","private":true,"scripts":{"build":"python3 build.py","start":"node server.js","test":"node tests/run-tests.js"},"version":"1.0.0"}
